@@ -1,0 +1,6 @@
+{
+  "name": "College Assignment Submission Tracker",
+  "description": "An elegant and comprehensive web application for faculty and students to track, manage, and analyze academic assignment submissions across multiple subjects with detailed reports and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
